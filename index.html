@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padaria Doce Sabor - Eventos JavaScript</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="topo">
+        <h1>Padaria Doce Sabor</h1>
+        <p>Loja virtual interativa — Encontro 28</p>
+    </header>
+
+    <main class="container">
+        <section class="painel">
+            <h2>Atividade 1 — Eventos básicos de clique</h2>
+            <div class="produto-principal" id="areaProdutoExemplo">
+                <div class="imagem-produto">
+                    <img id="imgProdutoPrincipal"
+                         src="img/produto_frente.jpg"
+                         data-alt-src="img/produto_verso.jpg"
+                         alt="Produto em destaque">
+                </div>
+                <div>
+                    <h3>Camiseta Casual</h3>
+                    <p>Valor: R$ 49,90</p>
+                    <p class="info-extra" style="display: none;">
+                        Disponível nos tamanhos P, M, G. Feita de algodão 100% orgânico.
+                    </p>
+                    <button id="btnVerDetalhes" type="button">Ver Detalhes</button>
+                    <button id="btnAdicionar" type="button">Adicionar ao Carrinho</button>
+                </div>
+            </div>
+
+            <div class="linha-controles">
+                <span>Quantidade:</span>
+                <button id="btnDiminuir" type="button" aria-label="Diminuir quantidade">−</button>
+                <strong id="quantidadeProduto">1</strong>
+                <button id="btnAumentar" type="button" aria-label="Aumentar quantidade">+</button>
+            </div>
+            <p id="mensagemConfirmacao" class="mensagem" aria-live="polite"></p>
+            <div class="carrinho">
+                <h3>Carrinho</h3>
+                <p>Itens: <span id="totalItens">0</span></p>
+                <p>Subtotal: <strong id="subtotal">R$ 0,00</strong></p>
+                <button id="btnLimparCarrinho" class="secundario" type="button">Limpar Carrinho</button>
+            </div>
+        </section>
+
+        <section class="painel">
+            <h2>Atividade 2 — Eventos de mouse e interação visual</h2>
+            <p>Passe o mouse sobre a imagem para alternar entre frente e verso.</p>
+            <p>Passe o mouse sobre a área do produto para exibir as informações extras.</p>
+            <p class="aviso">A imagem usa os caminhos img/produto_frente.jpg e img/produto_verso.jpg.</p>
+        </section>
+
+        <section class="painel">
+            <h2>Atividade 3 — Eventos de formulário e validação</h2>
+            <form id="formCadastro" novalidate>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com">
+                <small id="erroEmail" class="mensagem-erro"></small>
+
+                <label for="senha">Senha:</label>
+                <input type="password" id="senha" name="senha" placeholder="Digite sua senha">
+                <small id="forcaSenha" class="mensagem-erro"></small>
+
+                <button type="submit">Cadastrar</button>
+                <p id="resultadoCadastro" class="mensagem" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section class="painel">
+            <h2>Atividade 4 — Eventos de teclado e interação avançada</h2>
+            <label for="campoBusca">Buscar produtos:</label>
+            <input type="text" id="campoBusca" placeholder="Buscar produtos...">
+            <div id="listaProdutos" class="lista-produtos">
+                <p class="produto-item" tabindex="0">Camiseta Básica</p>
+                <p class="produto-item" tabindex="0">Calça Jeans Slim</p>
+                <p class="produto-item" tabindex="0">Tênis Esportivo</p>
+            </div>
+
+            <label for="campoMensagem">Digite sua mensagem:</label>
+            <textarea id="campoMensagem" rows="5" cols="50" maxlength="200"
+                      placeholder="Digite sua mensagem aqui..."></textarea>
+            <p>Caracteres restantes: <span id="contadorCaracteres">200</span></p>
+            <p class="aviso">Atalho: pressione Ctrl + Enter para adicionar o produto ao carrinho.</p>
+
+            <div id="galeriaProdutos" class="galeria" tabindex="0" style="outline: none;">
+                <img class="produto-galeria ativo" src="img/prod1.jpg" alt="Produto 1">
+                <img class="produto-galeria" src="img/prod2.jpg" alt="Produto 2" style="display: none;">
+                <img class="produto-galeria" src="img/prod3.jpg" alt="Produto 3" style="display: none;">
+            </div>
+            <div class="linha-controles">
+                <button id="btnAnterior" type="button">Anterior</button>
+                <button id="btnProximo" type="button">Próximo</button>
+            </div>
+        </section>
+
+        <section class="painel">
+            <h2>Atividade 5 — Projeto integrado: checkout</h2>
+            <form id="formCheckout">
+                <label for="nomeCliente">Nome:</label>
+                <input type="text" id="nomeCliente" required placeholder="Nome completo">
+                <label for="emailCheckout">Email:</label>
+                <input type="email" id="emailCheckout" required placeholder="seuemail@exemplo.com">
+                <button type="submit">Finalizar pedido</button>
+                <p id="resultadoCheckout" class="mensagem" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Padaria Doce Sabor — Prática de Eventos JavaScript</p>
+    </footer>
+</body>
+</html>

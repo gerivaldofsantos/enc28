@@ -1,0 +1,22 @@
+ENCONTRO 28 — PRÁTICA 11 — EVENTOS JAVASCRIPT
+
+Arquivos:
+- index.html
+- styles.css
+- script.js
+- pasta img/ (adicione as imagens usadas nos exemplos)
+
+Para executar:
+1. Abra a pasta no VS Code.
+2. Coloque as imagens nos caminhos abaixo:
+   img/produto_frente.jpg
+   img/produto_verso.jpg
+   img/prod1.jpg
+   img/prod2.jpg
+   img/prod3.jpg
+3. Abra index.html no navegador (ou use Live Server).
+
+Observação:
+Os slides apresentam alguns trechos como estrutura/sugestão, sem a lógica completa.
+As validações de email/senha, filtro, contador, navegação da galeria, carrinho e checkout
+foram completadas para permitir a execução das tarefas descritas nos slides.
